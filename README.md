@@ -1,6 +1,6 @@
 # Profile App
 
-SwiftUI playground for my personal card: gentle glass background, skills chips in the center, and a Telegram button.
+SwiftUI playground for personal card.
 
 ## Preview
 Drop your screenshot below this line:
@@ -8,10 +8,9 @@ Drop your screenshot below this line:
 <img src="Profile/screenshot-placeholder.png" alt="Preview" width="320" />
 
 ## What’s inside
-- Custom FlowLayout so skill bubbles wrap nicely.
-- Light blur stays bright even in dark mode.
-- MVVM (`ProfileViewModel`) keeps data separate from the view.
-- Soft animations for the card, skills, and contact button.
+- Custom FlowLayout so skill bubbles wrap nicely
+- Light blur
+- MVVM
 
 ## Run it
 1. Clone the repo.
