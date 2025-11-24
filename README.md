@@ -3,9 +3,7 @@
 SwiftUI playground for personal card.
 
 ## Preview
-Drop your screenshot below this line:
-
-<img src="Profile/screenshot-placeholder.png" alt="Preview" width="320" />
+<img src="Profile/screenshot-placeholder.png" alt="Preview" width="300" />
 
 ## What’s inside
 - Custom FlowLayout so skill bubbles wrap nicely
